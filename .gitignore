@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Alembic cache
+alembic/__pycache__/
+alembic/versions/__pycache__/
+app/db/migrations/__pycache__/
+app/migrations/__pycache__/
+
+# Database / data files
+*.db
+*.sqlite3
+pgdata/
+data/
+logs/
+
+# Docker
+*.log
+*.pid
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
